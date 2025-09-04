@@ -1,0 +1,18 @@
+Archivos principales de NESTJS
+
+- eslinttrc.js:
+- prettierrc.js
+- nest-cli.json: 
+
+
+Estructura de un module:
+
+
+Siempre se va a usar el decorador @Module({
+    imports:[],
+    export:[],
+    controllers:[],
+    services:[]
+})
+y la clase --> 
+export class NameModule {}

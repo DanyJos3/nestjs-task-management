@@ -37,3 +37,31 @@ nest g service tasks --no-spec
 ##################################################################
 
 NESTJS PIPES 
+
+Sirve para realizar validaciones a los atributos de los DTOs
+Se debe declarar que se ejecute en el app.globalPipe()
+
+######################################################
+ORM (Object Relational Mapping)
+Es una tecnica que te permite manipular datos de una base de datos, y usando un paradigma orientado a objetos.
+
+TypeORM 
+@Entity -> Sirve para decirle a Nestjs que una clase es una entidad de BD
+
+Patrones que se pueden utilizar
+Active Record vs Data Mapper 
+
+Active Record: Define una sola clase con sus propiedades y funciones para interatuar
+con las BD.
+
+Data Mapper: Crea 2 archivos, una clase con las propiedades basicas de la entidad y otra clase 
+de tipo repositorio para la integracion con la BD.
+Se usa el decorador@EntityRepository(Task)
+
+repository: delete vs remove 
+delete -> solo necesita un id y devuelve el numero de filas afectadas:
+remove -> necesitas enviarle todo el objeto, para eso necesitas buscarlos antes
+
+preferimos delete porque hacemos menos llamados a la BD. 
+
+

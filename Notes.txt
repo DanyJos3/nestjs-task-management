@@ -16,3 +16,24 @@ Siempre se va a usar el decorador @Module({
 })
 y la clase --> 
 export class NameModule {}
+
+
+Para crear modules:
+nest g module tasks
+
+
+Para crear controllers:
+nest g controller tasks --no-spec (spec, es un archivo de especificacion,, donde se pueden escribir las pruebas)
+
+Providers:
+No todos los providerd son servicios
+
+Services: 
+Los servicios se implementan mediante los providers
+
+nest g service tasks --no-spec
+
+
+##################################################################
+
+NESTJS PIPES 
